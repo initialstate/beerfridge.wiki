@@ -22,4 +22,4 @@ Here is a list of all the equipment that we will be using in this tutorial with 
 - **Compact Refrigerator**
     (example: [http://www.lowes.com/pd_591037-47224-FFBC46L2QS_1z11pmp__](http://www.lowes.com/pd_591037-47224-FFBC46L2QS_1z11pmp__))
     
-[<< Part 1: Introduction](Home) - [Part 1: Unboxing to Power-On >>](Part-1.-Unboxing-to-Power-On)
+[<< Part 1: Introduction](Home) - [Part 2: A Wii Balance Board Scale >>](Part-2.-Wii-Balance-Board-Scale)
