@@ -1,25 +1,25 @@
-Here is a list of all the equipment that we'll be using in this workshop with some links.
+Here is a list of all the equipment that we will be using in this tutorial with links to where you can purchase each item.
 
-- **CanaKit Raspberry Pi 2 Ultiamte Starter Kit**
-    ([http://www.canakit.com/raspberry-pi-starter-ultimate-kit.html](http://www.canakit.com/raspberry-pi-starter-ultimate-kit.html)). This workshop will utilize the following parts from this kit:
+- **CanaKit Raspberry Pi 2 Ultiamte Starter Kit (or equivalent)**
+    ([http://www.canakit.com/raspberry-pi-starter-ultimate-kit.html](http://www.canakit.com/raspberry-pi-starter-ultimate-kit.html)). This tutorial will utilize the following parts from this kit:
     - Raspberry Pi 2 Model B 1 GB
     - 8 GB MicroSD Card
     - Raspberry Pi 2 Case
     - 2.5A MicroUSB Power Supply
     - Breadboard
     - 40-Pin Breakout Board + Ribbon Cable
-    - Push Button Switch
-    - LED
-    - 10K Ohm and 220 Ohm Resistors
+    - Two 10K Ohm Resistors
+- **Wii Balance Board**
+    ([http://www.amazon.com/Wii-Fit-Game-Balance-Board-Nintendo/dp/B000VJRU44/](http://www.amazon.com/Wii-Fit-Game-Balance-Board-Nintendo/dp/B000VJRU44/))
+- **Wii Fit Rechargeable Batter Pack**
+    ([http://www.amazon.com/gp/product/B001D21F58](http://www.amazon.com/gp/product/B001D21F58))
+- **Bluetooth Adapter**
+    (example: [http://www.amazon.com/gp/product/B00JN5Y5E0](http://www.amazon.com/gp/product/B00JN5Y5E0))
 - **Waterproof DS18D20 Digital Temperature Sensor**
     ([https://www.adafruit.com/products/381](https://www.adafruit.com/products/381))
 - **Magnetic Contact Switch**
     ([https://www.adafruit.com/products/375](https://www.adafruit.com/products/375))
-- **5" LCD, 800x480 with Touchscreen**
-    ([https://www.adafruit.com/products/2260](https://www.adafruit.com/products/2260))
-- **1' HDMI Cable**
-- **1' MicroUSB Cable**
-- **Wireless Keyboard / Mouse**
-    ([http://www.amazon.com/Logitech-Wireless- Combo-MK270-Keyboard/dp/B00BP5KOPA](http://www.amazon.com/Logitech-Wireless- Combo-MK270-Keyboard/dp/B00BP5KOPA))
+- **Compact Refrigerator**
+    (example: [http://www.lowes.com/pd_591037-47224-FFBC46L2QS_1z11pmp__](http://www.lowes.com/pd_591037-47224-FFBC46L2QS_1z11pmp__))
     
 [<< Part 1: Introduction](Home) - [Part 1: Unboxing to Power-On >>](Part-1.-Unboxing-to-Power-On)
