@@ -44,7 +44,7 @@ ACK to data write received
 84.9275927 lbs
 ```
 
-The script is taking the number of weight measurements specified on line 10 and outputting the average. 
+The wiiboard_test.py script is taking the number of weight measurements specified on line 10 and outputting the average: 
 
 ```python
 # --------- User Settings ---------
