@@ -44,13 +44,15 @@ ACK to data write received
 84.9275927 lbs
 ```
 
-The script is taking the number of weight measurements specified on line 10 and outputting the average. You can play with this number by changing the value and re-running the script to see the variation in weight measured and time required for each measurement. Weigh yourself, weigh your dog, weigh whatever and see if the measurements make sense. To stop the script, press CTRL+C.
+The script is taking the number of weight measurements specified on line 10 and outputting the average. 
 
 ```python
 # --------- User Settings ---------
 WEIGHT_SAMPLES = 500
 # ---------------------------------
 ```
+
+You can play with this number by changing the value and re-running the script to see the variation in weight measured and time required for each measurement. Weigh yourself, weigh your dog, weigh whatever and see if the measurements make sense. To stop the script, press CTRL+C.
 
 You have now successfully converted your Wii Balance Board into a Raspberry Pi connected scale. Let's get it ready to start taking measurements of our refrigerator.
 
