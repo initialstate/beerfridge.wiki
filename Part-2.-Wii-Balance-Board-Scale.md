@@ -1,4 +1,8 @@
 ##Overview
+
+![Wii Balance Board Under Refrigerator](https://github.com/InitialState/beerfridge/wiki/img/wiiboard_under_fridge.jpg)
+> _A compact refrigerator sitting on top of a Wii Balance Board_
+
 The first step of this project is to find an easy, reliable way to detect how many bottles are in our refrigerator. If we assume that only bottles of the same type are inside the refrigerator, then we can use a scale to weigh the refrigerator and all of its contents. Once we know the weight of the refrigerator and the weight of a bottle, simple math will tell us how many bottles are present. 
 
 We need more than just a scale. We need a scale that we can control and read with a single-board computer like a Raspberry Pi. We need a scale that is either always on or turns on automatically on command. We need a scale that will fit neatly under our refrigerator without sticking out but has enough surface area to keep the refrigerator balanced and not wobbly.
