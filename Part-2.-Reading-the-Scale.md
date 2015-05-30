@@ -52,4 +52,6 @@ WEIGHT_SAMPLES = 500
 # ---------------------------------
 ```
 
+You have now successfully converted your Wii Balance Board into a Raspberry Pi connected scale. Let's get it ready to start taking measurements of our refrigerator.
+
 [<< Part 2: Bluetooth Setup](Part-2.-Bluetooth-Setup) - [Part 2: Hardware Tweaks >>](Part-2.-Hardware-Tweaks)
