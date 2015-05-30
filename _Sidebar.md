@@ -7,7 +7,9 @@
     - [Reading the Scale](Part-2.-Reading-the-Scale)
     - [Hardware Tweaks](Part-2.-Hardware-Tweaks)
     - [Final Destination](Part-2.-Final-Destination)
-- [**Part 3**: Door Sensor](Part-3.-Door-Sensor)
-- [**Part 4**: Temperature Sensor](Part-4.-Temperature-Sensor)
-- [**Part 5**: Putting it All Together](Part-5.-Putting-it-All-Together)
+- [**Part 3**: Adding Sensors](Part-3.-Adding-Sensors)
+    - [Wiring the Circuits](Part-3.-Wiring-the-Circuits)
+    - [Door Sensor](Part-3.-Door-Sensor)
+    - [Temperature Sensor](Part-3.-Temperature-Sensor)
+- [**Part 4**: Putting it All Together](Part-4.-Putting-it-All-Together)
 
