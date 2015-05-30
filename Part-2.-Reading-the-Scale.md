@@ -44,7 +44,7 @@ ACK to data write received
 84.9275927 lbs
 ```
 
-To stop the script, press CTRL+C. The script is taking the number of weight measurements specified on line 10 and outputting the average. You can play with this number to see the variation in measurement and time required for each measurement. 
+The script is taking the number of weight measurements specified on line 10 and outputting the average. You can play with this number by changing the value and re-running the script to see the variation in weight measured and time required for each measurement. Weigh yourself, weigh your dog, weigh whatever and see if the measurements make sense. To stop the script, press CTRL+C.
 
 ```python
 # --------- User Settings ---------
