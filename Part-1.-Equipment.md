@@ -11,7 +11,7 @@ Here is a list of all the equipment that we will be using in this tutorial with 
     - Two 10K Ohm Resistors
 - **Wii Balance Board**
     ([http://www.amazon.com/Wii-Fit-Game-Balance-Board-Nintendo/dp/B000VJRU44/](http://www.amazon.com/Wii-Fit-Game-Balance-Board-Nintendo/dp/B000VJRU44/))
-- **Wii Fit Rechargeable Batter Pack**
+- **Wii Fit Rechargeable Battery Pack**
     ([http://www.amazon.com/gp/product/B001D21F58](http://www.amazon.com/gp/product/B001D21F58))
 - **Bluetooth Adapter**
     (example: [http://www.amazon.com/gp/product/B00JN5Y5E0](http://www.amazon.com/gp/product/B00JN5Y5E0))
