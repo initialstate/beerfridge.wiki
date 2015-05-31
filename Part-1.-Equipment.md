@@ -19,6 +19,8 @@ Here is a list of all the equipment that we will be using in this tutorial with 
     ([https://www.adafruit.com/products/381](https://www.adafruit.com/products/381))
 - **Magnetic Contact Switch**
     ([https://www.adafruit.com/products/375](https://www.adafruit.com/products/375))
+- **3/8" Felt Pads** ([http://www.amazon.com/Waxman-Self-Stick-Round-Heavy-pieces/dp/B000VYN7CS](http://www.amazon.com/Waxman-Self-Stick-Round-Heavy-pieces/dp/B000VYN7CS))
+- **Pencil**
 - **Compact Refrigerator**
     (example: [http://www.lowes.com/pd_591037-47224-FFBC46L2QS_1z11pmp__](http://www.lowes.com/pd_591037-47224-FFBC46L2QS_1z11pmp__))
     
