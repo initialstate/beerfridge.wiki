@@ -1,4 +1,4 @@
-## PiOT 101: Raspberry Pi + Internet of Things
+## Beer/Wine Fridge of Awesomeness
 
 - [Introduction](Home)
 - [**Part 1**: Equipment](Part-1.-Equipment)
@@ -12,4 +12,3 @@
     - [Door Sensor](Part-3.-Door-Sensor)
     - [Temperature Sensor](Part-3.-Temperature-Sensor)
 - [**Part 4**: Putting it All Together](Part-4.-Putting-it-All-Together)
-
