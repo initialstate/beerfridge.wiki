@@ -14,6 +14,6 @@ Devices:
 	hci0	00:1A:7D:DA:71:13
 ```
 
-We are now ready to connect and communicate with the Wii Balance Board. We will not be permanently pairing our Board with our Pi like we do with most of our bluetooth devices. The Wii Balance Board was never intended to be paired with anything other than a Wii, and permanent pairing proved to be quite the confusing challenge (if you find an elegant solution for permanent pairing of the Wii Balance Board, please let me know). Pairing will happen every time we run our Python script. This will force the second required tweak to the Board that we will get to in a bit.
+We are now ready to connect and communicate with the Wii Balance Board. We will not be permanently pairing our Board with our Pi like we do with most of our bluetooth devices. The Wii Balance Board was never intended to be paired with anything other than a Wii, and permanent pairing proved to be quite the confusing challenge (if you find an elegant solution for permanent pairing of the Wii Balance Board, please let me know). Pairing will happen every time we run our Python script. 
     
 [<< Part 2: A Wii Balance Board Scale](Part-2.-Wii-Balance-Board-Scale) - [Part 2: Reading the Scale >>](Part-2.-Reading-the-Scale)
