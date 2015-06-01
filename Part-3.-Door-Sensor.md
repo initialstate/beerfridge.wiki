@@ -2,7 +2,7 @@
 
 First, let's test the door sensor to make sure it is working. We will run the following Python script to test the door sensor:
 
-_switch_test.py_
+_https://github.com/InitialState/beerfridge/blob/master/switch_test.py_
 ```python
 import RPi.GPIO as io 
 
