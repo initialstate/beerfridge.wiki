@@ -97,6 +97,6 @@ $ sudo python temperature_test.py
 
 If you are seeing valid temperature readings output to the prompt, then the temperature sensor is working. Heat up the sensor by holding it in your hand or cool it down by sticking in on ice (it is waterproof). 
 
-Once you are done playing, kill the script with CTRL+C. Place the end of the probe inside the refrigerator. We are now ready to put everything together.
+Once you are done playing, kill the script with CTRL+C. Place the end of the probe inside the refrigerator. I used longer jumper wires so that the door could close on the skinnier jumper wires instead of the thicker DS18B20 cable. We are now ready to put everything together.
 
 [<< Part 3: Door Sensor](Part-3.-Door-Sensor) - [Part 4: Putting it All Together >>](Part-4.-Putting-it-All-Together)
