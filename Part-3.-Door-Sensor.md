@@ -40,6 +40,6 @@ Once this script is running, touch the flat ends of the switch together and pull
 
 > **NOTE**: The reason you need to prefix "sudo" to the command that runs this script is because access to the general purpose input/output (GPIO) pins requires super users access. sudo (pronounced soo-doo) is short for "super user do"
 
-Uses two-sided tape or mounting tape to connect the door sensor to your refrigerator door. Make sure the side with the connected wires is on the frame of the refrigerator and the side without wires is on the door itself. With the switch_test.py script running, make sure the sensor accurately detects when the door is open and closed.
+Uses two-sided tape or mounting tape to connect the door sensor to your refrigerator door. Make sure the side with the connected wires is on the frame of the refrigerator and the side without wires is on the door itself. With the switch_test.py script running, make sure the sensor accurately detects when the door is open and closed. CTRL+C stops the script.
  
 [<< Part 3: Wiring the Circuits](Part-3.-Wiring-the-Circuits) - [Part 3: Temperature Sensor >>](Part-3.-Temperature-Sensor)
