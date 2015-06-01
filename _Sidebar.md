@@ -12,3 +12,6 @@
     - [Door Sensor](Part-3.-Door-Sensor)
     - [Temperature Sensor](Part-3.-Temperature-Sensor)
 - [**Part 4**: Putting it All Together](Part-4.-Putting-it-All-Together)
+    - [Initial State](Part-4.-Initial-State)
+    - [The Final Script](Part-4.-The-Final-Script)
+    - [Your Personal Dashboard](Part-4.-Your-Personal-Dashboard)
