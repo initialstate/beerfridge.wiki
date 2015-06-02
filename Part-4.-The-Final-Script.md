@@ -28,6 +28,19 @@ ACCESS_KEY = "INSERT_ACCESS_KEY_HERE"
 - TEMPERATURE_DELAY specifies the delay in seconds between temperature measurements. If you stream a temperature measurement every 60 seconds, this will be ~44,000 data points per month.
 - BUCKET_NAME specifies the name of the data bucket that will show up in your Initial State account.
 - BUCKET_KEY should be set to a unique name. The BUCKET_KEY parameter allows you to append to an existing bucket or create a new bucket. Simply pick a name for this parameter (i.e. beerfridge1234).
-- ACCESS_KEY is your Initial State account key that you used in the [Part 4: Initial State >>](Part-4.-Initial-State) section.
+- ACCESS_KEY is your Initial State account key that you used in the [Part 4: Initial State](Part-4.-Initial-State) section.
+
+Once you have specified each parameter in this section and saved your changes, you are ready to run the final script. Before we run the script, let's go through what it is going to do.
+
+- At the start of the script, you will be asked to pair your Wii Balance Board with your Raspberry Pi. Use the lever that you hacked together in section [Part 2: Hardware Tweaks](Part-2.-Hardware-Tweaks) to press the sync button when prompted.
+- Once the script is running, the number of bottles present in your refrigerator will be calculated only when the door closes. This value will be streamed to your Initial State account when it changes.
+- Every time a bottle is removed from your refrigerator, a bottle removed event will be streamed to your Initial State account.
+- Every time the door opens or closes, a door status event will be streamed to your Initial State account.
+- The temperature inside your refrigerator will be streamed to your Initial State account at the interval specified by TEMPERATURE_DELAY.
+
+Run the script to start the magic.
+```
+$ sudo python beerfridge.py
+```
 
 [<< Part 4: Initial State](Part-4.-Initial-State) - [Part 4: Your Personal Dashboard >>](Part-4.-Your-Personal-Dashboard)
