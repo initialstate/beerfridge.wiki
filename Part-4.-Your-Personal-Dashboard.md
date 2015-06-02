@@ -12,4 +12,6 @@ Switch to the Waves visualization to better see the history of your refrigerator
 
 I can see that while I was out-of-town on May 28, my under 21 years of age nephew (who was house-sitting) opened up my beer fridge at 1 am only to realize that those new electronic gizmos sitting near the refrigerator might just be snooping on his beer thievery habits. He thought better of taking a beer and simply closed the door. Ha!
 
+That's it. If you have any questions or have any comments about this tutorial, please email me at jamie@initialstate.com.
+
 [<< Part 4: The Final Script](Part-4.-The-Final-Script)
