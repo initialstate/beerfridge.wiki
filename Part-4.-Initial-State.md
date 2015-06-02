@@ -73,6 +73,10 @@ Go back to your Initial State account in your web browser. A new data bucket cal
 
 ![Example Stream Screenshot](https://github.com/InitialState/beerfridge/wiki/img/example-stream.png)
 
-You will want to step through the Waves tutorial to familiarize yourself with how to use this data visualization tool. You can also view the data in Tiles - the dashboard tool you will be using in an upcoming step. You are now ready to start streaming real data from your refrigerator.
+You will want to step through the Waves tutorial to familiarize yourself with how to use this data visualization tool. Next, view the data in Tiles to see this same data in dashboard form. 
+
+![Example Stream Screenshot](https://github.com/InitialState/beerfridge/wiki/img/example-stream-tiles.png)
+
+You are now ready to start streaming real data from your refrigerator.
 
 [<< Part 4: Putting it All Together](Part-4.-Putting-it-All-Together) - [Part 4: The Final Script >>](Part-4.-The-Final-Script)
