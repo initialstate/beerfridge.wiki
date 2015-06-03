@@ -1,3 +1,5 @@
+![Equipment](https://github.com/InitialState/beerfridge/wiki/img/equipment.jpg)
+
 Here is a list of all the equipment that we will be using in this tutorial with links to where you can purchase each item.
 
 - **CanaKit Raspberry Pi 2 Ultimate Starter Kit (or equivalent)**
