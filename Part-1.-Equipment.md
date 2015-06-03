@@ -1,6 +1,6 @@
 Here is a list of all the equipment that we will be using in this tutorial with links to where you can purchase each item.
 
-- **CanaKit Raspberry Pi 2 Ultiamte Starter Kit (or equivalent)**
+- **CanaKit Raspberry Pi 2 Ultimate Starter Kit (or equivalent)**
     ([http://www.canakit.com/raspberry-pi-starter-ultimate-kit.html](http://www.canakit.com/raspberry-pi-starter-ultimate-kit.html)). This tutorial will utilize the following parts from this kit:
     - Raspberry Pi 2 Model B 1 GB
     - 8 GB MicroSD Card
