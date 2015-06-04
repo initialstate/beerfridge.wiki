@@ -9,6 +9,12 @@ How do you take a perfectly good beer or wine fridge and make it awesome? A good
 
 Thanks to new, simple-to-use Internet of Things (IoT) technologies, anyone can transform their beer or wine fridge into the envy of the neighborhood in a matter of minutes. 
 
+***
+**Project level:** Beginner -
+**Approximate time to complete:** 30 minutes -
+**Data points produced per month:** 50,000
+***
+
 In this step-by-step tutorial, you will:
 - setup a Wii balance board as a scale to detect the number of bottles inside your refrigerator
 - wire up a door sensor to detect when your refrigerator door is open or closed
