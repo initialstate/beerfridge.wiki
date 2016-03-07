@@ -15,3 +15,4 @@
     - [Initial State](Part-4.-Initial-State)
     - [The Final Script](Part-4.-The-Final-Script)
     - [Your Personal Dashboard](Part-4.-Your-Personal-Dashboard)
+- [**Part 5**: BONUS Configure Your Own Beer Alerts](Part-5.-Configure-Your-Own-Beer-Alerts)
