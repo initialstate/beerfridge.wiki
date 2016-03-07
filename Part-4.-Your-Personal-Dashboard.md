@@ -14,4 +14,4 @@ I can see that while I was out-of-town on May 28, my under 21 years of age nephe
 
 That's it. If you have any questions or have any comments about this tutorial, please email me at jamie@initialstate.com.
 
-[<< Part 4: The Final Script](Part-4.-The-Final-Script)
+[<< Part 4: The Final Script](Part-4.-The-Final-Script) - [Part 5: BONUS Configure Your Own Beer Alerts >>](Part-5.-Configure-Your-Own-Beer-Alerts)
