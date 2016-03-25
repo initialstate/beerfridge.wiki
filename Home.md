@@ -11,6 +11,8 @@ How do you take a perfectly good beer or wine fridge and make it awesome? A good
 
 Thanks to new, simple-to-use Internet of Things (IoT) technologies, anyone can transform their beer or wine fridge into the envy of the neighborhood in a matter of minutes. 
 
+![Project](https://github.com/InitialState/beerfridge/wiki/img/project_overview.jpg)
+
 ```
 Project level: Beginner
 Approximate time to complete: 30 minutes
