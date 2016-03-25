@@ -3,7 +3,7 @@
 
 #Introduction
 
-[![IMAGE ALT TEXT HERE](https://github.com/InitialState/beerfridge/wiki/img/Beerfridge github image.jpg)](https://youtu.be/2YU_OdLMAVI)
+[![Beer Fridge of Awesomeness](https://github.com/InitialState/beerfridge/wiki/img/Beerfridge Github Image.png)](https://youtu.be/2YU_OdLMAVI)
 
 
 
