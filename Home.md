@@ -3,7 +3,9 @@
 
 #Introduction
 
-![Beer Fridge of Awesomeness](https://github.com/InitialState/beerfridge/wiki/img/beerfridge.jpg)
+[![Intro Movie Thumbnail](https://github.com/InitialState/beerfridge/wiki/img/beerfridge github image.jpg)(https://youtu.be/2YU_OdLMAVI)]
+
+![Beer Fridge of Awesomeness]
 
 _**UPDATE July 16, 2015: Emoji support added to the dashboard and other data visualizations**_
 
