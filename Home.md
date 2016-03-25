@@ -5,10 +5,6 @@
 
 [![Beer Fridge of Awesomeness](https://github.com/InitialState/beerfridge/wiki/img/Beerfridge Github Image.png)](https://youtu.be/2YU_OdLMAVI)
 
-
-
-![Beer Fridge of Awesomeness]
-
 _**UPDATE July 16, 2015: Emoji support added to the dashboard and other data visualizations**_
 
 _**UPDATE March 7, 2016: New bonus section on adding beer alerts/notifications**_
