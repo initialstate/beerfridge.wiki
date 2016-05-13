@@ -14,7 +14,7 @@ Checking connectivity... done.
 You should see four python files in the new beerfridge directory - beerfridge.py, switch_test.py, temperature_test.py, and wiiboard_test.py. 
 
 ```
-$ cd beerfidge
+$ cd beerfridge
 $ ls
 README.md		beerfridge.py		switch_test.py		temperature_test.py	wiiboard_test.py
 ```
