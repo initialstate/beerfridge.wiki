@@ -2,8 +2,6 @@
 
 Let's create a SMS alert whenever inventory gets low inside of our fridge.  
 
-> _*Trigger notifications are currently in Alpha. Email contact@initialstate.com for an invitation to be a part of the Trigger development experience._
-
 We are going to follow the Trigger notification setup process outlined at http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger.  
 
 1. Make sure your beer data bucket is loaded.
