@@ -1,4 +1,4 @@
-##Overview
+## Overview
 
 ![Wii Balance Board Under Refrigerator](https://github.com/InitialState/beerfridge/wiki/img/wiiboard_under_fridge.jpg)
 > _A compact refrigerator sitting on top of a Wii Balance Board_
@@ -11,4 +11,4 @@ The Wii Balance Board is almost the perfect solution (with two simple tweaks tha
 
 The Wii Balance Board uses bluetooth for all communications. We will just need a bluetooth adapter plugged in to our Raspberry Pi and a little Python magic to control it.
 
-[<< Part 1: Equipment](Part 1. Equipment) - [Part 2: Bluetooth Setup >>](Part-2.-Bluetooth-Setup)
+[<< Part 1: Equipment](Part-1.-Equipment) - [Part 2: Bluetooth Setup >>](Part-2.-Bluetooth-Setup)
