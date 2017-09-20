@@ -1,7 +1,7 @@
-#Beer/Wine Fridge of Awesomeness
+# Beer/Wine Fridge of Awesomeness
 ---
 
-#Introduction
+# Introduction
 
 [![Beer Fridge of Awesomeness](https://github.com/InitialState/beerfridge/wiki/img/BeerfridgeVideoImage.png)](https://youtu.be/2YU_OdLMAVI)
 
@@ -27,4 +27,4 @@ In this step-by-step tutorial, you will:
 - turn that information into your personal refrigerator dashboard that you can access on your laptop or mobile device
 - setup your own beer inventory alerts (email+SMS)
 
-[Part 1: Equipment >>](Part 1. Equipment)
+[Part 1: Equipment >>](Part-1.-Equipment)
